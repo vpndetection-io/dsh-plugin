@@ -77,6 +77,8 @@ for (const seen of [out, key]) {
 }
 assert.match(out.prompt, /connect it on the VPNDetection plugin page/);
 assert.match(key.prompt, /set VPNDETECTION_API_KEY/);
+// A key is only refused at the first lookup, and the skills then say to sign in again, which a key has no page for.
+assert.match(key.prompt, /unauthorized.*wrong or revoked/);
 assert.equal(out.status.state, 'waiting-authorization', JSON.stringify(out.status));
 const page = new URL(out.authorization.authorizationUrl);
 assert.equal(`${page.origin}${page.pathname}`, 'https://api.vpndetection.io/oauth/authorize');

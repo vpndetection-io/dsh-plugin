@@ -14,7 +14,8 @@ const GUIDANCE = 'Tools named `mcp__vpndetection__*` come from the VPNDetection 
     + ' `mcp__vpndetection__*` tool appears in your tool list, VPNDetection is not connected yet; ';
 const HOW_TO_CONNECT = {
     'sign-in': 'ask the user to connect it on the VPNDetection plugin page in Plugins.',
-    'key': 'ask the user to set VPNDETECTION_API_KEY to a working VPNDetection API key where DeepSeek Harness starts, and start it again.',
+    'key': 'ask the user to set VPNDETECTION_API_KEY to a working VPNDetection API key where DeepSeek Harness starts, and start it again.'
+        + ' If a tool answers `unauthorized`, that key is wrong or revoked: ask for the same, since there is no sign-in here to repeat.',
 };
 
 export const name = SERVER;
