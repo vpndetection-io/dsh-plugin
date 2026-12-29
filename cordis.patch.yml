@@ -1,0 +1,3 @@
+- insert:
+    - id: vpndetection
+      name: '@vpndetection/dsh-plugin'
