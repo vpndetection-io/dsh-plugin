@@ -1,6 +1,6 @@
 {
     "name": "@vpndetection/dsh-plugin",
-    "version": "1.0.3",
+    "version": "1.0.4",
     "description": "Official VPNDetection plugin for DeepSeek Harness. Look up whether an IP address is a VPN, Tor, a proxy, a privacy relay or a server.",
     "keywords": ["dsh-plugin", "deepseek-harness", "mcp", "vpn-detection", "proxy-detection", "tor", "ip-lookup"],
     "homepage": "https://vpndetection.io",
