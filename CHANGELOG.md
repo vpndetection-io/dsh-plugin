@@ -2,6 +2,13 @@
 
 What each release changed for you, newest first. Each line is a commit's summary, linked to its full description and diff.
 
+## 1.0.5 - 2027-01-02
+
+### Fixes
+
+- `vpndetection-check-ips` and `vpndetection-review-traffic` say a bot's operator, and whether it's verified, come with a paid plan that includes bot details ([`4fd726c`](https://github.com/vpndetection-io/dsh-plugin/commit/4fd726c8bc079b8b8bbbab86433d072567ef1cf0))
+- `vpndetection-review-traffic` says which other details need a paid plan that includes them, such as an ISP proxy's confidence and the company that uses an address, and that the relay and Tor details, the reverse DNS name and the RPKI status come with any key ([`4fd726c`](https://github.com/vpndetection-io/dsh-plugin/commit/4fd726c8bc079b8b8bbbab86433d072567ef1cf0))
+
 ## 1.0.4 - 2027-01-01
 
 ### Fixes
